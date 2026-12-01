@@ -99,3 +99,5 @@ __pycache__/
 !/reports/pi3-dispatch-e2e-360m-cooled-20261112/
 !/results/integration/dispatch-e2e-360m-extra-cooled-20261201/
 !/reports/pi3-dispatch-e2e-360m-extra-cooled-20261201/
+!/results/integration/selection-135m-20261201/
+!/reports/pi3-selection-135m-20261201/

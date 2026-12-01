@@ -286,6 +286,11 @@ four-thread processes, and a [third attempt in a cold room](docs/q5_hardware_coo
 still capped in 22 samples, so by the rule fixed beforehand nothing is claimed for
 the second model.
 
+A [head-to-head capture](docs/q5_selection_analysis.md) of the three accepted
+candidates, under a rule committed before it, keeps the **thread-adaptive candidate**:
+the dispatch candidate fell 1.4–1.5% behind the plain loop in prefill at one and two
+threads. The choice covers SmolLM2-135M only, and nothing is enabled by default.
+
 The [campaign summary](docs/q5_campaign_summary.md) lists every candidate, rule and
 open item in one place.
 

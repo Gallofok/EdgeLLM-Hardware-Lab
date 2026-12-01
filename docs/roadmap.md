@@ -62,8 +62,8 @@ not establish that it passed.
 - [x] Add cooling (hardware or a colder room), reboot, and rerun SmolLM2-360M under the original protocol:
   [no decision a third time](q5_hardware_cooling_analysis.md) with a cold room; the second model is
   left out of every claim.
-- [ ] Choose one accepted candidate in a single head-to-head capture:
-  [protocol and rule fixed](q5_selection.md); [runner](../scripts/integration/selection_e2e.py) added; capture pending.
+- [x] Choose one accepted candidate in a single head-to-head capture:
+  [the thread-adaptive candidate is kept](q5_selection_analysis.md); dispatch fell below the floor in prefill.
 - [x] Run the [thread-adaptive two-row candidate](q5_adaptive.md) through its predeclared gates:
   [accepted](q5_adaptive_analysis.md), decode +14.6% and +13.1% at one and two threads.
 - [x] Probe what limits four-thread decode with the

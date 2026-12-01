@@ -95,11 +95,11 @@ Each statement is as strong as the analysis it cites, and no stronger.
    [extra-cooled rerun](q5_hardware_cooling_analysis.md) capped in 22 samples, all in
    four-thread processes run back to back. As fixed in advance, no further thermal
    rerun is planned; a fan would need a new protocol.
-2. **Which accepted candidate to keep.** Candidates 4, 5 and 7 are all accepted on
-   the first model and were never compared with each other in one paired capture.
-   Candidate 4 is the simplest and uses the reviewed engine patch unchanged.
-   Candidate 7 is the only one that also passes the kernel gate at width 960.
-   A [head-to-head protocol](q5_selection.md) keeps 7 unless it is measurably worse.
+2. **Which accepted candidate to keep: candidate 5.** The
+   [head-to-head capture](q5_selection_analysis.md) found 7 1.4–1.5% behind 4 in
+   prefill at one and two threads, below the 0.99 floor, so by the fallback the
+   thread-adaptive candidate was kept (geometric mean 1.125 against the original).
+   It has never been tested at width 960.
 3. **Whether to enable anything by default.** Nothing has been enabled.
 4. **What limits four-thread decode.** If it is memory traffic, more throughput would
    need fewer bytes per token, which is a property of the model file.
