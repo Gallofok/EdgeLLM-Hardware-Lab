@@ -64,9 +64,21 @@ prefill is where they can differ. P has no hints and is expected to trail D and 
 decode at one and two threads by a few percent, as its separate capture did. These
 expectations play no part in the rule.
 
-## Not yet implemented
+## Runner
 
-The current runner (`scripts/integration/perf_run.py`) pairs the original with one
-candidate. A runner for four variants, with fixture tests, is added in a separate
-commit before the capture. Running this protocol on the board needs the same
-device-operation authorization as every earlier capture.
+`scripts/integration/selection_e2e.py` runs this capture and applies the rule. Before
+timing it refuses any candidate whose executable, libraries or gate harnesses differ
+from the hashes in that candidate's accepted capture, or whose capture used another
+model. Fixture mode exercises the runner and report with synthetic data; fixture
+telemetry has no throttle readings, so a fixture capture can never decide. Running it
+on the board needs the same device-operation authorization as every earlier capture.
+
+```bash
+vcgencmd get_throttled          # must print throttled=0x0
+python3 scripts/integration/selection_e2e.py collect --output .state/selection-135m
+python3 scripts/integration/selection_e2e.py report --input .state/selection-135m \
+  --reports reports/selection-135m
+```
+
+Build directories default to `build/ggml-two-row-plain`, `build/ggml-adaptive` and
+`build/ggml-dispatch`; `--plain`, `--adaptive` and `--dispatch` override them.

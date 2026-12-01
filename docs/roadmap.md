@@ -62,7 +62,7 @@ not establish that it passed.
 - [ ] Add cooling (hardware or a colder room), reboot, and rerun SmolLM2-360M under the original protocol:
   [protocol fixed](q5_hardware_cooling.md), capture pending.
 - [ ] Choose one accepted candidate in a single head-to-head capture:
-  [protocol and rule fixed](q5_selection.md); four-variant runner and capture pending.
+  [protocol and rule fixed](q5_selection.md); [runner](../scripts/integration/selection_e2e.py) added; capture pending.
 - [x] Run the [thread-adaptive two-row candidate](q5_adaptive.md) through its predeclared gates:
   [accepted](q5_adaptive_analysis.md), decode +14.6% and +13.1% at one and two threads.
 - [x] Probe what limits four-thread decode with the
