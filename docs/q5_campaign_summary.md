@@ -16,8 +16,9 @@ and 4 threads. All candidates remain **off by default**.
 - **The board's highest decode throughput did not rise.** Four-thread decode stays at
   about 16.3 t/s in every build.
 - **Nothing is established end to end for a second model.** On SmolLM2-360M the
-  candidate passes its kernel gate and correctness gates, and both end-to-end
-  attempts ended in no decision because the board overheated.
+  candidate passes its kernel gate and correctness gates, and all three end-to-end
+  attempts ended in no decision because the board overheated. By the rule fixed
+  before the third, the second model is left out of every claim.
 
 ## Candidates, in order
 
@@ -32,7 +33,9 @@ and 4 threads. All candidates remain **off by default**.
 | 7 | Dispatch (hinted, plain or original per call) | passed at 576 and 960, 1.25–1.31x | No decision uncooled; **accepted** under the cooled protocol: prefill +15.0 to +15.9%; decode +14.5%, +12.9%, +0.1% | [first](q5_dispatch_analysis.md), [rerun](q5_dispatch_rerun_analysis.md) |
 
 Candidate 7 on SmolLM2-360M: kernel gate passed at width 960; end to end **no
-decision** twice, at 82.7 and 82.2 degrees Celsius.
+decision** three times, at 82.7, 82.2 and 80.6 degrees Celsius; the
+[third](q5_hardware_cooling_analysis.md) used a cold room and no pause between
+processes.
 
 ### Two rules were in use, and it matters
 
@@ -88,11 +91,10 @@ Each statement is as strong as the analysis it cites, and no stronger.
 
 ## Open items
 
-1. **Cooling, then a clean rerun on SmolLM2-360M.** This is the only way left to get
-   a decision for the second model. It needs more cooling (a fan, a heatsink or a colder room), a reboot to clear the
-   firmware's latched flag, and the original uncooled protocol with the original
-   cleanliness test.
-   [Protocol fixed in advance](q5_hardware_cooling.md).
+1. **SmolLM2-360M is closed without a decision.** The
+   [extra-cooled rerun](q5_hardware_cooling_analysis.md) capped in 22 samples, all in
+   four-thread processes run back to back. As fixed in advance, no further thermal
+   rerun is planned; a fan would need a new protocol.
 2. **Which accepted candidate to keep.** Candidates 4, 5 and 7 are all accepted on
    the first model and were never compared with each other in one paired capture.
    Candidate 4 is the simplest and uses the reviewed engine patch unchanged.

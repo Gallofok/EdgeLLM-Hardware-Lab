@@ -282,7 +282,9 @@ frequency-capping temperature, and the rule withholds any verdict then. A
 [cooled rerun](docs/q5_dispatch_rerun_analysis.md) accepted it on SmolLM2-135M, with
 prefill 15.0–15.9% faster, decode 14.5% and 12.9% faster at one and two threads and
 four-thread decode unchanged. The SmolLM2-360M rerun overheated again inside
-four-thread processes, so nothing is claimed for the second model.
+four-thread processes, and a [third attempt in a cold room](docs/q5_hardware_cooling_analysis.md)
+still capped in 22 samples, so by the rule fixed beforehand nothing is claimed for
+the second model.
 
 The [campaign summary](docs/q5_campaign_summary.md) lists every candidate, rule and
 open item in one place.

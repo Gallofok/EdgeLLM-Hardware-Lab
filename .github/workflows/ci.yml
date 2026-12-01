@@ -77,6 +77,7 @@ jobs:
           python scripts/integration/two_row_e2e.py report --input results/integration/dispatch-e2e-360m-20261112 --reports build/verified-reports/dispatch-e2e-360m
           python scripts/integration/two_row_e2e.py report --input results/integration/dispatch-e2e-135m-cooled-20261112 --reports build/verified-reports/dispatch-e2e-135m-cooled
           python scripts/integration/two_row_e2e.py report --input results/integration/dispatch-e2e-360m-cooled-20261112 --reports build/verified-reports/dispatch-e2e-360m-cooled
+          python scripts/integration/two_row_e2e.py report --input results/integration/dispatch-e2e-360m-extra-cooled-20261201 --reports build/verified-reports/dispatch-e2e-360m-extra-cooled
       - name: C++17 scalar kernel correctness and benchmark smoke (host only)
         run: |
           cmake -S . -B build/kernels -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON

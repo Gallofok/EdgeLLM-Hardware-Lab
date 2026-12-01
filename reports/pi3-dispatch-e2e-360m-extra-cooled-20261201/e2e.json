@@ -1,0 +1,379 @@
+{
+  "data_kind": "real",
+  "source_commit": "5f92cf1931b371a3a229ed1d056a04b761604413",
+  "groups": [
+    {
+      "phase": "prefill",
+      "threads": 1,
+      "pairs": [
+        {
+          "pair": "s0-t1",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 2.801863133837542,
+          "compatible": 3.26244701538983,
+          "ratio": 1.1643848609126937
+        },
+        {
+          "pair": "s1-t1",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 2.8048356216686936,
+          "compatible": 3.2645243821351144,
+          "ratio": 1.1638915153940237
+        },
+        {
+          "pair": "s2-t1",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 2.8031518893969642,
+          "compatible": 3.2640070288994933,
+          "ratio": 1.1644060535020355
+        },
+        {
+          "pair": "s3-t1",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 2.80163061278673,
+          "compatible": 3.263906569357983,
+          "ratio": 1.1650024648008237
+        }
+      ],
+      "original_mean_ts": 2.8028703144224822,
+      "original_process_sd": 0.0014711661943996094,
+      "compatible_mean_ts": 3.2637212489456053,
+      "compatible_process_sd": 0.0008915731250702313,
+      "paired_ratio_mean": 1.164421223652394,
+      "paired_ratio_sd": 0.0004546003717237068,
+      "paired_ratio_min": 1.1638915153940237,
+      "paired_ratio_max": 1.1650024648008237,
+      "change_pct": 16.44212236523941
+    },
+    {
+      "phase": "prefill",
+      "threads": 2,
+      "pairs": [
+        {
+          "pair": "s0-t2",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 5.579145475804069,
+          "compatible": 6.471642616336964,
+          "ratio": 1.1599702220355292
+        },
+        {
+          "pair": "s1-t2",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 5.572741939929577,
+          "compatible": 6.470065373205712,
+          "ratio": 1.161020094407507
+        },
+        {
+          "pair": "s2-t2",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 5.578869481646106,
+          "compatible": 6.470198424730519,
+          "ratio": 1.1597687391714022
+        },
+        {
+          "pair": "s3-t2",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 5.576818218599898,
+          "compatible": 6.472208118064023,
+          "ratio": 1.1605556904253767
+        }
+      ],
+      "original_mean_ts": 5.576893778994912,
+      "original_process_sd": 0.0029561808968127552,
+      "compatible_mean_ts": 6.4710286330843045,
+      "compatible_process_sd": 0.0010622736239357666,
+      "paired_ratio_mean": 1.1603286865099538,
+      "paired_ratio_sd": 0.0005690967872549843,
+      "paired_ratio_min": 1.1597687391714022,
+      "paired_ratio_max": 1.161020094407507,
+      "change_pct": 16.03286865099538
+    },
+    {
+      "phase": "prefill",
+      "threads": 4,
+      "pairs": [
+        {
+          "pair": "s0-t4",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 10.883587404596762,
+          "compatible": 12.539269530881704,
+          "ratio": 1.1521265061541797
+        },
+        {
+          "pair": "s1-t4",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 10.886021593923699,
+          "compatible": 12.587881152962593,
+          "ratio": 1.1563343912516975
+        },
+        {
+          "pair": "s2-t4",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 10.860522419508138,
+          "compatible": 12.480568307455597,
+          "ratio": 1.1491683203965826
+        },
+        {
+          "pair": "s3-t4",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 10.813586495427801,
+          "compatible": 12.543214687657317,
+          "ratio": 1.1599495406043903
+        }
+      ],
+      "original_mean_ts": 10.860929478364099,
+      "original_process_sd": 0.03358828969864318,
+      "compatible_mean_ts": 12.537733419739302,
+      "compatible_process_sd": 0.044026693210952005,
+      "paired_ratio_mean": 1.1543946896017125,
+      "paired_ratio_sd": 0.004728579891570581,
+      "paired_ratio_min": 1.1491683203965826,
+      "paired_ratio_max": 1.1599495406043903,
+      "change_pct": 15.439468960171254
+    },
+    {
+      "phase": "decode",
+      "threads": 1,
+      "pairs": [
+        {
+          "pair": "s0-t1",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 2.343279792404768,
+          "compatible": 2.7161513460984335,
+          "ratio": 1.159123786626867
+        },
+        {
+          "pair": "s1-t1",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 2.3501125595759422,
+          "compatible": 2.734541918581779,
+          "ratio": 1.1635791262164923
+        },
+        {
+          "pair": "s2-t1",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 2.349447501995748,
+          "compatible": 2.7326807359221346,
+          "ratio": 1.1631163214333784
+        },
+        {
+          "pair": "s3-t1",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 2.3343048584028514,
+          "compatible": 2.7339033239042227,
+          "ratio": 1.1711852091910477
+        }
+      ],
+      "original_mean_ts": 2.344286178094827,
+      "original_process_sd": 0.007330883087420367,
+      "compatible_mean_ts": 2.7293193311266424,
+      "compatible_process_sd": 0.008812553194425813,
+      "paired_ratio_mean": 1.1642511108669464,
+      "paired_ratio_sd": 0.005036880114389371,
+      "paired_ratio_min": 1.159123786626867,
+      "paired_ratio_max": 1.1711852091910477,
+      "change_pct": 16.425111086694642
+    },
+    {
+      "phase": "decode",
+      "threads": 2,
+      "pairs": [
+        {
+          "pair": "s0-t2",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 4.383814634724515,
+          "compatible": 5.0526535657185425,
+          "ratio": 1.1525700757728454
+        },
+        {
+          "pair": "s1-t2",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 4.373533911879258,
+          "compatible": 5.05266336662113,
+          "ratio": 1.1552816254373244
+        },
+        {
+          "pair": "s2-t2",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 4.371975214485905,
+          "compatible": 5.047957683583009,
+          "ratio": 1.1546171778049734
+        },
+        {
+          "pair": "s3-t2",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 4.375326339434193,
+          "compatible": 5.047764853048912,
+          "ratio": 1.1536887677506764
+        }
+      ],
+      "original_mean_ts": 4.376162525130968,
+      "original_process_sd": 0.005281955629513872,
+      "compatible_mean_ts": 5.050259867242898,
+      "compatible_process_sd": 0.0027707849119887173,
+      "paired_ratio_mean": 1.154039411691455,
+      "paired_ratio_sd": 0.0011773993781887808,
+      "paired_ratio_min": 1.1525700757728454,
+      "paired_ratio_max": 1.1552816254373244,
+      "change_pct": 15.403941169145497
+    },
+    {
+      "phase": "decode",
+      "threads": 4,
+      "pairs": [
+        {
+          "pair": "s0-t4",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 6.727668537854456,
+          "compatible": 6.748672413926649,
+          "ratio": 1.0031220141054826
+        },
+        {
+          "pair": "s1-t4",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 6.707862213537833,
+          "compatible": 6.633113077463774,
+          "ratio": 0.9888564890430813
+        },
+        {
+          "pair": "s2-t4",
+          "order": [
+            "original",
+            "compatible"
+          ],
+          "original": 6.760158943013387,
+          "compatible": 6.682294404185175,
+          "ratio": 0.9884818479144363
+        },
+        {
+          "pair": "s3-t4",
+          "order": [
+            "compatible",
+            "original"
+          ],
+          "original": 6.681704358790653,
+          "compatible": 6.714973025243052,
+          "ratio": 1.0049790689120552
+        }
+      ],
+      "original_mean_ts": 6.7193485132990824,
+      "original_process_sd": 0.0330843942714587,
+      "compatible_mean_ts": 6.6947632302046625,
+      "compatible_process_sd": 0.049230237525135535,
+      "paired_ratio_mean": 0.9963598549937639,
+      "paired_ratio_sd": 0.00891405520425032,
+      "paired_ratio_min": 0.9884818479144363,
+      "paired_ratio_max": 1.0049790689120552,
+      "change_pct": -0.3640145006236106
+    }
+  ],
+  "formal_processes": 24,
+  "formal_native_repetitions": 144,
+  "sensor_samples": 2732,
+  "max_temperature_c": 80.592,
+  "frequencies_mhz": [
+    1200.0
+  ],
+  "throttled_raw": [
+    "0x0",
+    "0x20000",
+    "0x20002"
+  ],
+  "current_throttle_flags": [
+    "frequency_capped_now"
+  ],
+  "missing_throttle_samples": 0,
+  "peak_child_rss_mb": 292.98828125,
+  "oom_cgroup_deltas": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+}
