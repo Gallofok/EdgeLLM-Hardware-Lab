@@ -119,6 +119,9 @@ class SelectionRuleTests(unittest.TestCase):
         self.assertIn("OPDA, PAOD, ADPO, DOAP", text)
         self.assertEqual(RULE["mean_paired_ratio_at_least"], 0.99)
         self.assertEqual(PROTOCOL["orders"], ["OPDA", "PAOD", "ADPO", "DOAP"])
+        self.assertIn("55 degrees Celsius or less", text)
+        self.assertEqual(PROTOCOL["cool_to_c"], 55.0)
+        self.assertEqual(RULE["clean_throttle_raw"], ["0x0"])
 
 
 class SelectionFixtureTests(unittest.TestCase):

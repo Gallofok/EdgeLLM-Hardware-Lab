@@ -34,10 +34,14 @@ three were accepted?** If not, it is kept.
   group.
 - **Gates before timing:** each candidate's own model-logit gate, smoke process and
   audited proofs, as in its own protocol.
-- **Conditions:** the same cooling and cooling check as the
-  [second-model rerun](q5_hardware_cooling.md), after a reboot with
-  `vcgencmd get_throttled` at `0x0`. The original cleanliness test applies: every
-  throttle sample must read `0x0`, or the capture gives no decision.
+- **Cool-down:** before every smoke, proof and formal process the runner idles until
+  the board reads 55 degrees Celsius or less, and gives up after 15 minutes, as in the
+  [cooled protocol](q5_dispatch_rerun.md). It changes no system setting. Each wait and
+  both temperatures are recorded with the process. (Amended before the capture; see
+  below.)
+- **Conditions:** after a reboot with `vcgencmd get_throttled` at `0x0`. The original
+  cleanliness test applies: every throttle sample must read `0x0`, or the capture
+  gives no decision. The room temperature and the supply's rating are recorded.
 
 ## Decision rule
 
@@ -63,6 +67,18 @@ prefill to the plain loop and A sends it to the hinted loop at one and two threa
 prefill is where they can differ. P has no hints and is expected to trail D and A in
 decode at one and two threads by a few percent, as its separate capture did. These
 expectations play no part in the rule.
+
+## Amendment before the capture
+
+The first version of this protocol ran processes back to back with no cool-down. Before
+any selection capture, the [extra-cooled SmolLM2-360M rerun](q5_hardware_cooling_analysis.md)
+showed that four four-thread processes in a row reach the capping temperature in a cold
+room, and the [first uncooled dispatch capture](q5_dispatch_analysis.md) had already
+capped on SmolLM2-135M. The cool-down was therefore added. It is the one used by the
+[cooled rerun](q5_dispatch_rerun_analysis.md) that stayed at or below 75.2 degrees on
+SmolLM2-135M. Unlike that rerun, the strict all-`0x0` test is kept, because a reboot
+clears the latched flag. The candidates, order, rule and runner checks are unchanged.
+Cooled figures describe short bursts from a cool start, not sustained load.
 
 ## Runner
 

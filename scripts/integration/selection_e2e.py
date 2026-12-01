@@ -20,6 +20,7 @@ if __package__ in (None, ""):
 
 from scripts.integration.perf_run import (
     HARNESS,
+    cool_down,
     graph_gate,
     hashes,
     model_gate,
@@ -70,6 +71,7 @@ PROTOCOL = dict(
     warmup=True,
     audit_formal=False,
     orders=list(ORDERS),
+    cool_to_c=55.0,
 )
 # Fixture slowdown factors on duration; smaller is faster. Synthetic, not evidence.
 FIXTURE_FACTORS = dict(original=1.0, plain=0.88, adaptive=0.87, dispatch=0.87)
@@ -162,6 +164,8 @@ def execute(output, builds=None, fixture=False, factors=None):
             write_json(raw, data)
             process = fixture_process(raw, identifier)
         else:
+            # Every variant waits under the same rule, so none inherits another's heat.
+            record["cool_down"] = cool_down(PROTOCOL["cool_to_c"])
             child_env = dict(
                 env,
                 EDGELLM_Q5_ROW4="0" if variant == "original" else "1",
