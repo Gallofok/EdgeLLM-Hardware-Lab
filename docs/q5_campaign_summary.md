@@ -92,10 +92,12 @@ Each statement is as strong as the analysis it cites, and no stronger.
    a decision for the second model. It needs a fan or heatsink, a reboot to clear the
    firmware's latched flag, and the original uncooled protocol with the original
    cleanliness test.
+   [Protocol fixed in advance](q5_hardware_cooling.md).
 2. **Which accepted candidate to keep.** Candidates 4, 5 and 7 are all accepted on
    the first model and were never compared with each other in one paired capture.
    Candidate 4 is the simplest and uses the reviewed engine patch unchanged.
    Candidate 7 is the only one that also passes the kernel gate at width 960.
+   A [head-to-head protocol](q5_selection.md) keeps 7 unless it is measurably worse.
 3. **Whether to enable anything by default.** Nothing has been enabled.
 4. **What limits four-thread decode.** If it is memory traffic, more throughput would
    need fewer bytes per token, which is a property of the model file.
