@@ -34,7 +34,7 @@ three were accepted?** If not, it is kept.
   group.
 - **Gates before timing:** each candidate's own model-logit gate, smoke process and
   audited proofs, as in its own protocol.
-- **Conditions:** the same hardware cooling as the
+- **Conditions:** the same cooling and cooling check as the
   [second-model rerun](q5_hardware_cooling.md), after a reboot with
   `vcgencmd get_throttled` at `0x0`. The original cleanliness test applies: every
   throttle sample must read `0x0`, or the capture gives no decision.

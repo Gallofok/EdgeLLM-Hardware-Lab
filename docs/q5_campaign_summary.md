@@ -89,7 +89,7 @@ Each statement is as strong as the analysis it cites, and no stronger.
 ## Open items
 
 1. **Cooling, then a clean rerun on SmolLM2-360M.** This is the only way left to get
-   a decision for the second model. It needs a fan or heatsink, a reboot to clear the
+   a decision for the second model. It needs more cooling (a fan, a heatsink or a colder room), a reboot to clear the
    firmware's latched flag, and the original uncooled protocol with the original
    cleanliness test.
    [Protocol fixed in advance](q5_hardware_cooling.md).

@@ -59,7 +59,7 @@ not establish that it passed.
   reached its capping temperature.
 - [x] Rerun the dispatch end-to-end captures under the [cooled protocol](q5_dispatch_rerun.md):
   [accepted on SmolLM2-135M, no decision on SmolLM2-360M](q5_dispatch_rerun_analysis.md).
-- [ ] Add hardware cooling, reboot, and rerun SmolLM2-360M under the original protocol:
+- [ ] Add cooling (hardware or a colder room), reboot, and rerun SmolLM2-360M under the original protocol:
   [protocol fixed](q5_hardware_cooling.md), capture pending.
 - [ ] Choose one accepted candidate in a single head-to-head capture:
   [protocol and rule fixed](q5_selection.md); four-variant runner and capture pending.
